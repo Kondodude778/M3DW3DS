@@ -1,0 +1,14 @@
+/build/
+/private/
+*.3dsx
+*.elf
+*.smdh
+*.bin
+*.pcm
+*.wua
+*.szs
+*.bfres
+*.sav
+*.zip
+*.csv
+__pycache__/

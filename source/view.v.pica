@@ -1,0 +1,33 @@
+.fvec projection[4]
+.fvec haze
+.fvec flow
+.fvec drift
+.constf constants(1.0,0.003921568627,0.0,0.0)
+.out pos position
+.out col color
+.out uv texcoord0
+.out uv1 texcoord1
+.proc main
+ mov r0.xyz, v0
+ mov r0.w, constants.x
+ dp4 r3.x, projection[0], r0
+ dp4 r3.y, projection[1], r0
+ dp4 r3.z, projection[2], r0
+ dp4 r1.x, projection[3], r0
+ mov r3.w, r1.x
+ mul r2, constants.yyyy, v1
+ mul r1.x, haze.x, r1.x
+ add r1.x, haze.y, r1.x
+ max r1.x, constants.z, r1.x
+ min r1.x, haze.w, r1.x
+ mul r1.y, haze.z, r2.w
+ add r2.w, r1.x, r1.y
+ add r4.xy, flow.xy, v2
+ mul r5.xy, drift.xy, r0.xz
+ add r5.xy, drift.zw, r5.xy
+ mov uv1.xy, r5
+ mov pos, r3
+ mov col, r2
+ mov uv.xy, r4
+ end
+.end
