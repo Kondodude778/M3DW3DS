@@ -8,11 +8,11 @@ The R6 runtime uses a custom C engine, libctru and Citro3D. It draws converted g
 
 [Build requirements](#building-r6) · [Controls](#controls) · [Performance testing](PERFORMANCE.md) · [Report a bug](https://github.com/Kondodude778/M3DW3DS/issues)
 
-## What works in R6
+## What works in The current build (haven't updated the source code yet)
 
 | Area | Current status |
 | --- | --- |
-| World 1 | Walkable map, course selection, bridge and animated miniatures. Ten destinations passed scripted navigation checks. |
+| ALL world maps| Walkable map, course selection, and animated miniatures. Multiple destinations passed scripted navigation checks. |
 | Characters | Mario, Luigi, Peach, Toad and Rosalina. Movement uses character-specific parameters with estimated defaults. Multiplayer is unavailable. |
 | Super Bell Hill | Primary movement and rendering test. Includes Cat climbing, clear pipes, enemies, collectibles and a goal sequence. |
 | Plessie's Plunging Falls | Mount, steer, jump, ride through three water sections and take the exit pipe to the goal. A scripted route reached the flagpole. |
